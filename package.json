@@ -1,0 +1,23 @@
+{
+  "name": "tp04_dai",
+  "version": "1.0.0",
+  "description": "Crear un servidor utilizando Node.js y Express que devuelva la hora actual en distintos formatos.",
+  "homepage": "https://github.com/Nicolas8701cole/Tp04_DAI#readme",
+  "bugs": {
+    "url": "https://github.com/Nicolas8701cole/Tp04_DAI/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nicolas8701cole/Tp04_DAI.git"
+  },
+  "license": "ISC",
+  "author": "Nicolas Frenkel",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
