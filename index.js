@@ -5,3 +5,6 @@ const port = 3000
 app.listen(port, () =>{
     console.log("Encendido")
 })
+
+//http://localhost:3000/hora
+//http://localhost:3000/fecha-completa
